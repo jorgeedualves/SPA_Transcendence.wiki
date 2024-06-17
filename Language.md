@@ -1,4 +1,4 @@
-Esta são as instruções para o Modulo de troca de idioma nas Páginas HTML:
+Instruções para o Modulo de troca de idioma nas Páginas HTML:
 
 1.  Configurar settings.py (Insira as seguintes configurações):**
 > Configurar sua aplicação para utilizar o middleware de internacionalização
